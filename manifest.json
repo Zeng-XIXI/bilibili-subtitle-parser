@@ -1,0 +1,43 @@
+{
+  "manifest_version": 3,
+  "name": "B站字幕提取器",
+  "version": "1.0.0",
+  "description": "自动捕获B站字幕，并在网页右侧面板中显示。",
+  "permissions": [
+    "activeTab"
+  ],
+  "host_permissions": [
+    "https://www.bilibili.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "打开字幕提取器"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.bilibili.com/*"
+      ],
+      "js": [
+        "interceptor.js"
+      ],
+      "run_at": "document_start",
+      "world": "MAIN"
+    },
+    {
+      "matches": [
+        "https://www.bilibili.com/*"
+      ],
+      "css": [
+        "panel.css"
+      ],
+      "js": [
+        "panel.js"
+      ],
+      "run_at": "document_start",
+      "world": "ISOLATED"
+    }
+  ]
+}
