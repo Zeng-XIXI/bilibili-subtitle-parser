@@ -4,7 +4,7 @@
 
 效果图如下：
 
-
+![image.png](assets\xgt.jpg)
 
 ## 如何部署
 
