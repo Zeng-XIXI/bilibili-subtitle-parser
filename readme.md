@@ -1,8 +1,16 @@
+# B站字幕总结
+
 最近在b站上自学的时候，发现视频字幕可以从网络请求中获取到，于是突发奇想通过自定义个浏览器扩展，让我每次在学习完整个视频之前，让大模型通过字幕先总结预告一下，这样我就能研判一下是否需要进一步学习。
 
 效果图如下：
 
-![image.png](https://p9-xtjj-sign.byteimg.com/tos-cn-i-73owjymdk6/1c88d69dd2444a93b2e2f5a0bef2c04c~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAgS25vd1doZXJl:q75.awebp?rk3s=f64ab15b&x-expires=1785903359&x-signature=uO68qibkG%2FdUokzs6s7Dw7OiKTQ%3D)
+
+
+## 如何部署
+
+把代码拉下后，直接打压缩包，通过本地导入的方式导入浏览器扩展中
+
+## 如何使用
 
 操作很简单，直接点击这个扩展，它会在浏览器右侧弹出一个弹窗，
 
