@@ -9,6 +9,16 @@
   "host_permissions": [
     "https://www.bilibili.com/*"
   ],
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "prompt.txt"
+      ],
+      "matches": [
+        "https://www.bilibili.com/*"
+      ]
+    }
+  ],
   "background": {
     "service_worker": "background.js"
   },
